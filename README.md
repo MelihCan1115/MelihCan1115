@@ -17,9 +17,11 @@
 
 ---
 
-### 🐧 Hi, I'm Melih
+###  Hi, I'm Melih
 
-I'm a founder, a researcher and an engineer who likes shipping things.
+I'm Melih, founder of PenguSoftech and a Computer Engineering MSc student.
+
+I enjoy building software products, experimenting with new technologies and researching autonomous systems that can operate when GPS isn't available.
 
 By day I run **PenguSoftech**, a small software studio where I design and build products end to end. The rest of the time I'm an MSc Computer Engineering student working on drones that keep flying when GPS goes dark, and on finding the jammers that make it go dark.
 
@@ -32,27 +34,27 @@ whoami:
   studying:    MSc Computer Engineering
   background:  BSc Electrical & Electronics Engineering
   researching: [GPS-denied navigation, jammer localization]
-  mascot:      Pengu 🐧 (tactical glasses, always on)
+  mascot:      Pengu  (tactical glasses, always on)
   motto:       Keep calm and fly high
 ```
 
 ---
 
-### 🚀 What I'm building
+###  What I'm building
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h4>🐧 PenguSoftech</h4>
-      Independent software studio. Small, sharp products, designed and shipped end to end.
+      <h4> PenguSoftech</h4>
+      Software & AI Product Studio focused on building digital products, autonomous systems and long-term technology ventures.
     </td>
     <td width="33%" valign="top">
-      <h4>🎯 TactiCS</h4>
-      Mobile app for learning Counter-Strike 2 smoke and utility lineups. Flutter, Android first.<br/><br/>
+      <h4> TactiCS</h4>
+      Mobile platform for learning, sharing and managing Counter-Strike 2 lineups and tactical setups..<br/><br/>
       <img src="https://img.shields.io/badge/status-in%20development-E8640C?style=flat-square&labelColor=101318" />
     </td>
     <td width="33%" valign="top">
-      <h4>🛰️ UAV research</h4>
+      <h4> UAV research</h4>
       MSc work on autonomous flight without satellite positioning, and on locating the source of RF jamming.
     </td>
   </tr>
@@ -60,7 +62,7 @@ whoami:
 
 ---
 
-### 🔬 Research interests
+###  Research interests
 
 - **GPS-denied navigation.** Keeping a UAV localized and autonomous when GNSS is jammed, spoofed or simply gone.
 - **Jammer localization.** Finding the source of RF interference from the air.
@@ -69,7 +71,7 @@ whoami:
 
 ---
 
-### 🛠️ Selected technologies
+###  Selected technologies
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=flutter,dart,python,cs,cpp,c,react,tensorflow,opencv,linux&perline=10" alt="Selected technologies" />
@@ -77,7 +79,7 @@ whoami:
 
 ---
 
-### 📊 GitHub stats
+###  GitHub stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=MelihCan1115&show_icons=true&hide_border=true&bg_color=101318&title_color=E8640C&icon_color=FF8A3D&text_color=F5F1E8&rank_icon=github" alt="GitHub stats" />
@@ -86,7 +88,7 @@ whoami:
 
 ---
 
-### 📡 Let's talk
+###  Let's talk
 
 Open to research collaboration, early product conversations and anything autonomous.
 
@@ -97,7 +99,7 @@ Open to research collaboration, early product conversations and anything autonom
 </p>
 
 <details>
-  <summary>🗂️ Earlier products</summary>
+  <summary> Earlier products</summary>
   <br/>
   <a href="https://fitruva.com/">Fitruva</a> ·
   <a href="https://notiral.com.tr/">Notiral</a> ·
