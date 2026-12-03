@@ -17,9 +17,9 @@
 
 ---
 
-### 🐧 Hi, I'm Melih
+###  Hi, I'm Melih
 
-I'm a founder, a researcher and an engineer who likes shipping things.
+I'm a founder, researcher and product builder passionate about software, autonomous systems and AI.
 
 By day I run **PenguSoftech**, a Software & AI Product Studio where I design and build products end to end. The rest of the time I'm an MSc Computer Engineering student working on drones that keep flying when GPS goes dark, and on finding the jammers that make it go dark.
 
@@ -38,21 +38,21 @@ whoami:
 
 ---
 
-### 🚀 What I'm building
+###  What I'm building
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h4>🐧 PenguSoftech</h4>
+      <h4> PenguSoftech</h4>
       Software & AI Product Studio focused on building digital products, autonomous systems and long-term technology ventures.
     </td>
     <td width="33%" valign="top">
-      <h4>📱 TactiCS</h4>
+      <h4> TactiCS</h4>
       PenguSoftech's first product: a mobile platform for learning and practicing tactical utility lineups. Flutter, Android first.<br/><br/>
       <img src="https://img.shields.io/badge/status-in%20development-163A70?style=flat-square&labelColor=0C1933" />
     </td>
     <td width="33%" valign="top">
-      <h4>🛰️ UAV research</h4>
+      <h4> UAV research</h4>
       MSc work on autonomous flight without satellite positioning, and on locating the source of RF jamming.
     </td>
   </tr>
@@ -60,7 +60,7 @@ whoami:
 
 ---
 
-### 🔬 Research interests
+###  Research interests
 
 - **GPS-denied navigation.** Keeping a UAV localized and autonomous when GNSS is jammed, spoofed or simply gone.
 - **Jammer localization.** Finding the source of RF interference from the air.
@@ -69,7 +69,7 @@ whoami:
 
 ---
 
-### 🛠️ Selected technologies
+###  Selected technologies
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=flutter,dart,python,cs,cpp,c,react,tensorflow,opencv,linux&perline=10" alt="Selected technologies" />
@@ -77,7 +77,7 @@ whoami:
 
 ---
 
-### 📊 GitHub stats
+###  GitHub stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=MelihCan1115&show_icons=true&hide_border=true&bg_color=0C1933&title_color=F2A92B&icon_color=F2A92B&text_color=E6ECF5&ring_color=F2A92B&rank_icon=github" alt="GitHub stats" />
@@ -86,7 +86,7 @@ whoami:
 
 ---
 
-### 📡 Let's talk
+###  Let's talk
 
 Open to research collaboration, early product conversations and anything autonomous.
 
@@ -95,15 +95,6 @@ Open to research collaboration, early product conversations and anything autonom
   <a href="mailto:mcan.kok.1115@gmail.com"><img src="https://img.shields.io/badge/Email-163A70?style=for-the-badge&logo=gmail&logoColor=FFFFFF" /></a>
   <img src="https://img.shields.io/badge/PenguSoftech-0C1933?style=for-the-badge" />
 </p>
-
-<details>
-  <summary>🗂️ Earlier products</summary>
-  <br/>
-  <a href="https://fitruva.com/">Fitruva</a> ·
-  <a href="https://notiral.com.tr/">Notiral</a> ·
-  <a href="https://yourresume.notiral.com/">YourResume</a> ·
-  <a href="https://wordlune.notiral.com/">WordLune</a>
-</details>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:163A70,100:0C1933&height=110&section=footer&text=Keep%20calm%20and%20fly%20high&fontColor=FFFFFF&fontSize=20&fontAlignY=70" alt="Keep calm and fly high" />
