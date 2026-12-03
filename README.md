@@ -33,7 +33,7 @@ whoami:
   background:  BSc Electrical & Electronics Engineering
   researching: [GPS-denied navigation, jammer localization]
   callsign: PENGU-01
-  motto:       Keep calm and fly high
+  motto: Projects fail, builds break, GPS gets jammed. Keep moving.
 ```
 
 ---
