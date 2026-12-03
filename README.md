@@ -77,21 +77,12 @@ whoami:
 
 ---
 
-###  GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MelihCan1115&show_icons=true&hide_border=true&bg_color=0C1933&title_color=F2A92B&icon_color=F2A92B&text_color=E6ECF5&ring_color=F2A92B&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MelihCan1115&layout=compact&hide_border=true&bg_color=0C1933&title_color=F2A92B&text_color=E6ECF5" alt="Top languages" />
-</p>
-
----
-
 ###  Let's talk
 
 Open to research collaboration, early product conversations and anything autonomous.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/melih-can-k%C3%B6k/"><img src="https://img.shields.io/badge/LinkedIn-163A70?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" /></a>
+  <a href="https://www.linkedin.com/in/melih-can-kok/"><img src="https://img.shields.io/badge/LinkedIn-163A70?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" /></a>
   <a href="mailto:mcan.kok.1115@gmail.com"><img src="https://img.shields.io/badge/Email-163A70?style=for-the-badge&logo=gmail&logoColor=FFFFFF" /></a>
   <img src="https://img.shields.io/badge/PenguSoftech-0C1933?style=for-the-badge" />
 </p>
