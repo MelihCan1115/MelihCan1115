@@ -88,5 +88,5 @@ Open to research collaboration, early product conversations and anything autonom
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:163A70,100:0C1933&height=110&section=footer&text=Keep%20calm%20and%20fly%20high&fontColor=FFFFFF&fontSize=20&fontAlignY=70" alt="Keep calm and fly high" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:163A70,100:0C1933&height=110&section=footer&text=Keep%20calm%20and%20fly%20high&fontColor=FFFFFF&fontSize=20&fontAlignY=70" alt="Projects fail, builds break, GPS gets jammed. Keep moving." />
 </p>
