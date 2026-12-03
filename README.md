@@ -88,5 +88,5 @@ Open to research collaboration, early product conversations and anything autonom
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:163A70,100:0C1933&height=110&section=footer&text=Projects%20fail,%20builds%20break,%20GPS%20gets%20jammed.%20Keep%20moving.&fontColor=FFFFFF&fontSize=20&fontAlignY=70" alt="Projects fail, builds break, GPS gets jammed. Keep moving." />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:163A70,100:0C1933&height=110&section=footer&text=GPS%20gets%20jammed.%20Progress%20doesn't.&fontColor=FFFFFF&fontSize=20&fontAlignY=70" />
 </p>
