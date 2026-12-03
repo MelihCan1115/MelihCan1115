@@ -21,7 +21,7 @@
 
 I'm a founder, a researcher and an engineer who likes shipping things.
 
-By day I run **PenguSoftech**, a small software studio where I design and build products end to end. The rest of the time I'm an MSc Computer Engineering student working on drones that keep flying when GPS goes dark, and on finding the jammers that make it go dark.
+By day I run **PenguSoftech**, a Software & AI Product Studio where I design and build products end to end. The rest of the time I'm an MSc Computer Engineering student working on drones that keep flying when GPS goes dark, and on finding the jammers that make it go dark.
 
 I started in electrical and electronics engineering, so I think in whole systems: signal, sensor, firmware, backend, app.
 
@@ -32,7 +32,7 @@ whoami:
   studying:    MSc Computer Engineering
   background:  BSc Electrical & Electronics Engineering
   researching: [GPS-denied navigation, jammer localization]
-  mascot:      Pengu 🐧 (tactical glasses, always on)
+  callsign: PENGU-01
   motto:       Keep calm and fly high
 ```
 
@@ -44,11 +44,11 @@ whoami:
   <tr>
     <td width="33%" valign="top">
       <h4>🐧 PenguSoftech</h4>
-      Independent software studio. Small, sharp products, designed and shipped end to end.
+      Software & AI Product Studio focused on building digital products, autonomous systems and long-term technology ventures.
     </td>
     <td width="33%" valign="top">
       <h4>📱 TactiCS</h4>
-      Mobile app for learning Counter-Strike 2 smoke and utility lineups. Flutter, Android first.<br/><br/>
+      PenguSoftech's first product: a mobile platform for learning and practicing tactical utility lineups. Flutter, Android first.<br/><br/>
       <img src="https://img.shields.io/badge/status-in%20development-163A70?style=flat-square&labelColor=0C1933" />
     </td>
     <td width="33%" valign="top">
